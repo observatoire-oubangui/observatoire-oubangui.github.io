@@ -1,7 +1,7 @@
 annee;declarant;partenaire;flux;code_sh;poids_net_kg;valeur_milliers_usd;estime;revise;date_extraction;source_declaree
 2024;Centrafrique;Émirats arabes unis;export;7108.12;2650;199100;non;non;2027-06-18;Déclarations douanières de la Centrafrique
 2024;Émirats arabes unis;Centrafrique;import;7108.12;5100;391600;non;oui;2027-06-18;Déclarations douanières des Émirats
-2025;Centrafrique;Émirats arabes unis;export;7108.12;;;oui;non;2027-06-18;Non publiée par la Centrafrique : valeur comblée par les données miroirs (voir note)
+2025;Centrafrique;Émirats arabes unis;export;7108.12;;;oui;non;2027-06-18;"Non publiée par la Centrafrique : cellules laissées vides ; estimation possible à partir de la ligne miroir des Émirats (voir note)"
 2025;Émirats arabes unis;Centrafrique;import;7108.12;5900;561700;non;non;2027-06-18;Déclarations douanières des Émirats
 2026;Centrafrique;Émirats arabes unis;export;7108.12;3050;448000;non;non;2027-06-18;Déclarations douanières de la Centrafrique
 2026;Émirats arabes unis;Centrafrique;import;7108.12;6120;900000;non;non;2027-06-18;Déclarations douanières des Émirats
